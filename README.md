@@ -51,7 +51,6 @@ Also experienced in cross-platform mobile development with Flutter and backend i
 
 <div align="center"><br>
   <a href="https://github.com/dgomesdev">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=dgomesdev&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dgomesdev&layout=compact&langs_count=7&theme=dark"/>
 </div>
 
