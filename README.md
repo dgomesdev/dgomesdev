@@ -1,10 +1,10 @@
-<h1 align = "justify"> Nice to meet you! I'm Danilo, Mobile Developer <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"></h1>
+<h1 align = "justify"> Nice to meet you! I'm Danilo, Android Developer <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"></h1>
 
-I am a Mobile Developer specializing in native Android development with Kotlin and Jetpack Compose. I have experience creating robust and scalable RESTful APIs from scratch using Java and Spring Boot, as well as developing applications that seamlessly integrate with both the APIs I build and existing ones.
+Android Developer with 3+ years of experience building, maintaining, and improving mobile applications using Kotlin and Java. Specialized in native Android development, application architecture, performance optimization, and production debugging, with experience in large-scale applications and agile development environments.
 
-With a strong ability to interact with both technical and non-technical teams, I approach problem-solving with a holistic perspective, ensuring solutions align with broader business objectives. I'm also able to document complex systems and processes, making them accessible to diverse audiences.
+Currently working on Samsung Wallet at SiDi, contributing to production features, resolving complex bugs, modernizing legacy code, and improving application stability. Experienced with Jetpack Compose, XML, Clean Architecture, MVVM, MVI, dependency injection, and automated testing.
 
-My previous experience in international business development has honed my skills in working with global projects, analyzing business needs beyond technical requirements, and effectively communicating with stakeholders across different cultures and disciplines. These experiences have equipped me to deliver impactful, well-rounded solutions in dynamic environments.
+Also experienced in cross-platform mobile development with Flutter and backend integrations using Firebase, Google Cloud Functions, and REST APIs. Combining software engineering expertise with an international business background, strong cross-functional communication skills, and experience collaborating with international teams.
 
 ✉️ If you think my skills could be useful for your project, don't hesitate to contact me:
 <br>
